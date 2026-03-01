@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskkManagement", "TaskkManagement\TaskkManagement.csproj", "{211A4B09-5319-46D7-86FD-A10DD3F0321C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{211A4B09-5319-46D7-86FD-A10DD3F0321C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{211A4B09-5319-46D7-86FD-A10DD3F0321C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{211A4B09-5319-46D7-86FD-A10DD3F0321C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{211A4B09-5319-46D7-86FD-A10DD3F0321C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3CC6050-3085-4EB8-ABAA-ABA222ADF105}
+	EndGlobalSection
+EndGlobal
